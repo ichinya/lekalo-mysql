@@ -1,0 +1,8 @@
+{
+  "schema": "lekalo/package/v1",
+  "id": "lekalo-mysql",
+  "version": "0.1.0",
+  "kind": "runtime",
+  "command": ["node", "bin/lekalo-mysql.cjs"],
+  "files": ["bin/lekalo-mysql.cjs"]
+}
